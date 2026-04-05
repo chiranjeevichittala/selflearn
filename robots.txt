@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+Sitemap: https://selflearn.in/sitemap.xml
+
+# SelfLearn.in — India's All-in-One Learning Platform
+# Crawl-delay: 10

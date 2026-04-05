@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — SelfLearn.in | India's All-in-One Learning Platform</title>
+  <meta name="description" content="Learn about SelfLearn.in — our mission to make quality education accessible to every learner in India across Technology, Pharma, Science, Maths, Social Studies and all domains." />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="SelfLearn.in" />
+  <link rel="canonical" href="https://selflearn.in/about.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://selflearn.in/about.html" />
+  <meta property="og:title" content="About SelfLearn.in — India's All-in-One Learning Platform" />
+  <meta property="og:description" content="Our mission: make quality self-learning content accessible to every learner in India and beyond." />
+  <meta property="og:site_name" content="SelfLearn.in" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://selflearn.in/about.html",
+        "url": "https://selflearn.in/about.html",
+        "name": "About SelfLearn.in",
+        "description": "About page for SelfLearn.in — mission, vision, values, and the team behind India's all-in-one self-learning platform.",
+        "isPartOf": { "@id": "https://selflearn.in/#website" },
+        "datePublished": "2025-04-05",
+        "dateModified": "2025-04-05",
+        "breadcrumb": {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home",     "item": "https://selflearn.in/" },
+            { "@type": "ListItem", "position": 2, "name": "About Us", "item": "https://selflearn.in/about.html" }
+          ]
+        }
+      },
+      {
+        "@type": "AboutPage",
+        "url": "https://selflearn.in/about.html",
+        "name": "About SelfLearn.in",
+        "description": "SelfLearn.in is India's most comprehensive self-learning platform, offering free tutorials, lessons, and audio content across every knowledge domain.",
+        "publisher": { "@id": "https://selflearn.in/#organization" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is SelfLearn.in?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SelfLearn.in is India's all-in-one self-learning platform offering free tutorials and lessons across Technology, Pharma, Mathematics, Science, Social Studies, School Curriculum, and every other knowledge domain."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is SelfLearn.in free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, the core content on SelfLearn.in is free for all learners. We are ad-supported to sustain free access. Premium features may be introduced in the future."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who is SelfLearn.in for?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SelfLearn.in is for everyone — students from Class 1 to Class 12, college students, working professionals, and lifelong learners across India and the world."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="shared.css" />
+
+  <style>
+    /* About-specific styles */
+    .mission-block {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin: 1.5rem 0 2.5rem;
+    }
+    @media (max-width: 580px) { .mission-block { grid-template-columns: 1fr; } }
+
+    .mission-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      transition: border-color 0.3s, background 0.3s;
+    }
+    .mission-card:hover {
+      border-color: rgba(201,168,76,0.3);
+      background: rgba(201,168,76,0.04);
+    }
+    .mission-card .mc-icon { font-size: 2rem; margin-bottom: 0.8rem; display: block; }
+    .mission-card .mc-title {
+      font-family: var(--ff-sans);
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--paper);
+      margin-bottom: 0.4rem;
+    }
+    .mission-card .mc-text {
+      font-size: 0.85rem;
+      color: var(--dim);
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    .domain-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+      gap: 0.75rem;
+      margin: 1.2rem 0 2rem;
+    }
+    .domain-card {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.8rem 1rem;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.82rem;
+      color: var(--dim);
+      font-family: var(--ff-sans);
+      transition: all 0.3s;
+    }
+    .domain-card:hover { border-color: rgba(201,168,76,0.3); color: var(--paper); }
+    .domain-card .dc-icon { font-size: 1.1rem; flex-shrink: 0; }
+
+    .stat-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
+    .stat-box {
+      flex: 1;
+      min-width: 120px;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.3rem;
+      text-align: center;
+    }
+    .stat-box .sb-num {
+      font-family: var(--ff-display);
+      font-size: 2.5rem;
+      font-weight: 600;
+      color: var(--gold);
+      line-height: 1;
+      display: block;
+    }
+    .stat-box .sb-label {
+      font-family: var(--ff-mono);
+      font-size: 0.62rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--dimmer);
+      margin-top: 0.4rem;
+      display: block;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+      padding: 1.2rem 0;
+    }
+    .faq-item:last-child { border-bottom: none; }
+    .faq-q {
+      font-family: var(--ff-sans);
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--paper);
+      margin-bottom: 0.5rem;
+    }
+    .faq-a {
+      font-size: 0.88rem;
+      color: var(--dim);
+      line-height: 1.8;
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="bg" aria-hidden="true"></div>
+
+  <nav class="topnav" aria-label="Site navigation">
+    <a href="/" class="logo" aria-label="SelfLearn.in Home">
+      <span class="logo-word"><span>Self</span>Learn</span>
+      <span class="logo-tld">.in</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
+      <li><a href="terms.html">Terms</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="page" id="main">
+    <span class="page-badge">Who We Are</span>
+    <h1 class="page-title">About <em>Us</em></h1>
+    <p class="page-meta">Founded 2025 &nbsp;·&nbsp; Based in India &nbsp;·&nbsp; Building the Knowledge Universe</p>
+
+    <div class="content">
+
+      <h2>Our Story</h2>
+      <p>SelfLearn.in was born from a simple, powerful idea: <strong>every person in India — and the world — deserves access to quality learning materials, regardless of their background, income, or location.</strong></p>
+      <p>We looked at the internet and saw a fragmented landscape. Technology learners had one platform. Medical students had another. School kids had yet another. Nobody had built a truly universal learning home — one platform that covers every domain of human knowledge, from Class 1 Mathematics to advanced Pharmaceutical Sciences, from Web Development to Ancient History.</p>
+      <p>So we decided to build it. That's SelfLearn.in.</p>
+
+      <h2>Our Mission</h2>
+      <div class="highlight-box">
+        <p><em>"To make self-directed, high-quality learning accessible to every curious mind — in every domain, at every level, for free."</em></p>
+      </div>
+
+      <div class="mission-block">
+        <div class="mission-card">
+          <span class="mc-icon">🎯</span>
+          <div class="mc-title">Universal Coverage</div>
+          <p class="mc-text">From school textbooks to professional-grade technology tutorials — all domains, all levels, one platform.</p>
+        </div>
+        <div class="mission-card">
+          <span class="mc-icon">🔊</span>
+          <div class="mc-title">Multi-format Learning</div>
+          <p class="mc-text">Text, audio, and visual content designed for how real people actually learn — not just how textbooks are written.</p>
+        </div>
+        <div class="mission-card">
+          <span class="mc-icon">🇮🇳</span>
+          <div class="mc-title">Built for India</div>
+          <p class="mc-text">Content aligned with Indian curricula (CBSE, ICSE, State Boards), industries, and aspirations — with a global lens.</p>
+        </div>
+        <div class="mission-card">
+          <span class="mc-icon">♾️</span>
+          <div class="mc-title">Always Free</div>
+          <p class="mc-text">Core learning content will always be free. We are ad-supported so that knowledge never sits behind a paywall.</p>
+        </div>
+      </div>
+
+      <h2>What We Cover</h2>
+      <p>SelfLearn.in is designed to be the most comprehensive knowledge platform ever built for Indian learners. Our coverage spans:</p>
+
+      <div class="domain-grid">
+        <div class="domain-card"><span class="dc-icon">💻</span> Technology</div>
+        <div class="domain-card"><span class="dc-icon">🤖</span> AI &amp; ML</div>
+        <div class="domain-card"><span class="dc-icon">💊</span> Pharma</div>
+        <div class="domain-card"><span class="dc-icon">🔢</span> Mathematics</div>
+        <div class="domain-card"><span class="dc-icon">⚗️</span> Chemistry</div>
+        <div class="domain-card"><span class="dc-icon">⚡</span> Physics</div>
+        <div class="domain-card"><span class="dc-icon">🧬</span> Biology</div>
+        <div class="domain-card"><span class="dc-icon">🗺️</span> Geography</div>
+        <div class="domain-card"><span class="dc-icon">🏛️</span> History</div>
+        <div class="domain-card"><span class="dc-icon">📊</span> Economics</div>
+        <div class="domain-card"><span class="dc-icon">⚖️</span> Civics</div>
+        <div class="domain-card"><span class="dc-icon">📚</span> CBSE / ICSE</div>
+        <div class="domain-card"><span class="dc-icon">☁️</span> Cloud &amp; DevOps</div>
+        <div class="domain-card"><span class="dc-icon">🧪</span> Clinical Research</div>
+        <div class="domain-card"><span class="dc-icon">📐</span> Statistics</div>
+        <div class="domain-card"><span class="dc-icon">🌐</span> &amp; Much More</div>
+      </div>
+
+      <h2>Our Vision for Learning</h2>
+      <p>We believe the best learning happens when content is <strong>clear, structured, honest, and human</strong>. We are building content that:</p>
+      <ul>
+        <li>Explains concepts from first principles, not just definitions.</li>
+        <li>Uses real examples that learners in India can relate to.</li>
+        <li>Offers audio lessons so you can learn while commuting, cooking, or doing anything.</li>
+        <li>Is structured progressively — from beginner to advanced within every topic.</li>
+        <li>Is constantly reviewed and updated as domains evolve.</li>
+      </ul>
+
+      <h2>Platform by the Numbers</h2>
+      <div class="stat-row">
+        <div class="stat-box">
+          <span class="sb-num">20+</span>
+          <span class="sb-label">Domains</span>
+        </div>
+        <div class="stat-box">
+          <span class="sb-num">500+</span>
+          <span class="sb-label">Topics Planned</span>
+        </div>
+        <div class="stat-box">
+          <span class="sb-num">3</span>
+          <span class="sb-label">Content Formats</span>
+        </div>
+        <div class="stat-box">
+          <span class="sb-num">Free</span>
+          <span class="sb-label">Always</span>
+        </div>
+      </div>
+
+      <h2>Frequently Asked Questions</h2>
+
+      <div class="faq-item">
+        <p class="faq-q">What is SelfLearn.in?</p>
+        <p class="faq-a">SelfLearn.in is India's all-in-one self-learning platform offering free tutorials and lessons across Technology, Pharma, Mathematics, Science, Social Studies, School Curriculum, and every other knowledge domain — in text, audio, and visual formats.</p>
+      </div>
+
+      <div class="faq-item">
+        <p class="faq-q">Is SelfLearn.in free to use?</p>
+        <p class="faq-a">Yes. The core content on SelfLearn.in is completely free for all learners. The platform is ad-supported (via Google AdSense) to sustain free access. We believe knowledge should not sit behind a paywall.</p>
+      </div>
+
+      <div class="faq-item">
+        <p class="faq-q">Who is SelfLearn.in for?</p>
+        <p class="faq-a">SelfLearn.in is for everyone — school students (Class 1–12), college students, working professionals, pharma industry workers, developers, and lifelong learners across India and the world.</p>
+      </div>
+
+      <div class="faq-item">
+        <p class="faq-q">When will SelfLearn.in launch?</p>
+        <p class="faq-a">We are actively building the platform. Join our waitlist on the <a href="/">home page</a> and you'll be among the first to know when we go live. We're targeting a launch within 6 months.</p>
+      </div>
+
+      <div class="faq-item">
+        <p class="faq-q">How can I contribute or partner with SelfLearn.in?</p>
+        <p class="faq-a">We welcome subject matter experts, educators, and content creators who share our mission. Reach out at <a href="mailto:partner@selflearn.in">partner@selflearn.in</a> with your proposal.</p>
+      </div>
+
+      <h2>Get in Touch</h2>
+      <p>We'd love to hear from you — whether you're a learner, educator, or partner. Visit our <a href="contact.html">Contact page</a> or email us directly at <a href="mailto:hello@selflearn.in">hello@selflearn.in</a>.</p>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-copy">© 2025 SelfLearn.in — All rights reserved</p>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="/">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms &amp; Conditions</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+  </footer>
+</body>
+</html>

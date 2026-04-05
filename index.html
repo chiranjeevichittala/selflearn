@@ -1,0 +1,1769 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>SelfLearn.in — Learn Everything, One Domain at a Time</title>
+  <meta name="description" content="SelfLearn.in is India's all-in-one self-learning platform covering Technology, Pharma, Mathematics, Science, Social Studies, School curriculum and more. Coming soon — join the waitlist." />
+  <meta name="keywords" content="selflearn, self learn india, online learning platform, tutorials, technology courses, pharma tutorials, school learning, maths tutorials, science lessons, social studies, free learning india, educational website india, cbse tutorials, icse tutorials" />
+  <meta name="author" content="SelfLearn.in" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#07070d" />
+  <link rel="canonical" href="https://selflearn.in/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://selflearn.in/" />
+  <meta property="og:title" content="SelfLearn.in — Learn Everything, One Domain at a Time" />
+  <meta property="og:description" content="India's most comprehensive self-learning platform. Tech, Pharma, Science, Maths, School — all under one roof. Coming soon." />
+  <meta property="og:image" content="https://selflearn.in/og-cover.png" />
+  <meta property="og:site_name" content="SelfLearn.in" />
+  <meta property="og:locale" content="en_IN" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@selflearnin" />
+  <meta name="twitter:title" content="SelfLearn.in — Learn Everything, One Domain at a Time" />
+  <meta name="twitter:description" content="India's all-in-one learning platform. Coming soon." />
+  <meta name="twitter:image" content="https://selflearn.in/og-cover.png" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://selflearn.in/#website",
+        "url": "https://selflearn.in/",
+        "name": "SelfLearn.in",
+        "description": "India's all-in-one self-learning platform covering Technology, Pharma, Mathematics, Science, Social Studies, and School curriculum.",
+        "inLanguage": "en-IN",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": { "@type": "EntryPoint", "urlTemplate": "https://selflearn.in/search?q={search_term_string}" },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://selflearn.in/#organization",
+        "name": "SelfLearn.in",
+        "url": "https://selflearn.in/",
+        "logo": { "@type": "ImageObject", "url": "https://selflearn.in/logo.png", "width": 512, "height": 512 },
+        "sameAs": ["https://twitter.com/selflearnin","https://linkedin.com/company/selflearnin","https://instagram.com/selflearn.in"],
+        "contactPoint": { "@type": "ContactPoint", "email": "hello@selflearn.in", "contactType": "customer support", "areaServed": "IN", "availableLanguage": ["English","Hindi"] }
+      },
+      {
+        "@type": "EducationalOrganization",
+        "@id": "https://selflearn.in/#edu",
+        "name": "SelfLearn.in",
+        "url": "https://selflearn.in/",
+        "description": "SelfLearn.in provides free tutorials across Technology, Pharmaceutical Sciences, Mathematics, Physics, Chemistry, Biology, Social Studies, History, Geography and School subjects for all age groups.",
+        "areaServed": { "@type": "Country", "name": "India" },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "SelfLearn Course Catalog",
+          "itemListElement": [
+            {"@type": "Course", "name": "Technology & Programming", "provider": {"@id": "https://selflearn.in/#edu"}},
+            {"@type": "Course", "name": "Pharmaceutical Sciences", "provider": {"@id": "https://selflearn.in/#edu"}},
+            {"@type": "Course", "name": "Mathematics", "provider": {"@id": "https://selflearn.in/#edu"}},
+            {"@type": "Course", "name": "Science", "provider": {"@id": "https://selflearn.in/#edu"}},
+            {"@type": "Course", "name": "Social Studies & Humanities", "provider": {"@id": "https://selflearn.in/#edu"}},
+            {"@type": "Course", "name": "School Curriculum (CBSE/ICSE)", "provider": {"@id": "https://selflearn.in/#edu"}}
+          ]
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://selflearn.in/#webpage",
+        "url": "https://selflearn.in/",
+        "name": "SelfLearn.in — Coming Soon",
+        "isPartOf": {"@id": "https://selflearn.in/#website"},
+        "about": {"@id": "https://selflearn.in/#edu"},
+        "description": "SelfLearn.in is coming soon — India's most comprehensive self-learning platform covering every domain.",
+        "breadcrumb": { "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://selflearn.in/"}] }
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ═══════════════════════════════════════════
+       TOKENS & RESET
+    ═══════════════════════════════════════════ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:         #07070d;
+      --paper:      #f0ebe0;
+      --paper-dim:  rgba(240,235,224,0.5);
+      --paper-dimmer: rgba(240,235,224,0.28);
+      --gold:       #c8a24a;
+      --gold-pale:  #e5d49a;
+      --gold-glow:  rgba(200,162,74,0.18);
+      --green:      #27604a;
+      --purple:     #6e3468;
+      --border:     rgba(240,235,224,0.08);
+      --border-gold: rgba(200,162,74,0.28);
+      --ff-serif:   'Cormorant Garamond', Georgia, serif;
+      --ff-sans:    'Syne', sans-serif;
+      --ff-mono:    'DM Mono', monospace;
+      --nav-h:      72px;
+    }
+
+    html { scroll-behavior: smooth; font-size: 16px; }
+
+    body {
+      background: var(--bg);
+      color: var(--paper);
+      font-family: var(--ff-sans);
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    /* ── Grain ── */
+    body::after {
+      content: '';
+      position: fixed; inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+      opacity: 0.028;
+      pointer-events: none;
+      z-index: 9998;
+    }
+
+    /* ═══════════════════════════════════════════
+       CANVAS BG — morphing blobs via JS
+    ═══════════════════════════════════════════ */
+    #bgCanvas {
+      position: fixed; inset: 0;
+      width: 100%; height: 100%;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    /* ═══════════════════════════════════════════
+       NAVIGATION
+    ═══════════════════════════════════════════ */
+    .nav {
+      position: fixed; top: 0; left: 0; right: 0;
+      z-index: 1000;
+      height: var(--nav-h);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 clamp(1.5rem, 5vw, 4rem);
+      transition: background 0.5s, backdrop-filter 0.5s, border-color 0.5s;
+    }
+    .nav.scrolled {
+      background: rgba(7,7,13,0.82);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: baseline;
+      gap: 0.05em;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+    .nav-logo-word {
+      font-family: var(--ff-sans);
+      font-weight: 800;
+      font-size: 1.3rem;
+      letter-spacing: -0.045em;
+      color: var(--paper);
+      transition: color 0.3s;
+    }
+    .nav-logo-word span { color: var(--gold); }
+    .nav-logo-tld {
+      font-family: var(--ff-mono);
+      font-size: 0.68em;
+      color: var(--gold);
+      opacity: 0.75;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      list-style: none;
+    }
+    .nav-links a {
+      font-family: var(--ff-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--paper-dimmer);
+      text-decoration: none;
+      transition: color 0.3s;
+      position: relative;
+    }
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -3px; left: 0; right: 100%;
+      height: 1px;
+      background: var(--gold);
+      transition: right 0.3s ease;
+    }
+    .nav-links a:hover { color: var(--paper); }
+    .nav-links a:hover::after { right: 0; }
+
+    .nav-cta {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .sound-btn {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(200,162,74,0.07);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-pale);
+      font-family: var(--ff-mono);
+      font-size: 0.64rem;
+      letter-spacing: 0.1em;
+      padding: 0.4rem 0.85rem;
+      border-radius: 100px;
+      cursor: pointer;
+      transition: all 0.3s;
+      flex-shrink: 0;
+    }
+    .sound-btn:hover { background: rgba(200,162,74,0.16); border-color: var(--gold); color: var(--gold); }
+
+    .av-bars {
+      display: flex;
+      align-items: flex-end;
+      gap: 2px;
+      height: 14px;
+    }
+    .av-bar {
+      width: 3px;
+      background: var(--gold);
+      border-radius: 2px;
+      height: 4px;
+    }
+    .sound-btn.on .av-bar:nth-child(1) { animation: avb 0.7s 0.00s ease-in-out infinite alternate; }
+    .sound-btn.on .av-bar:nth-child(2) { animation: avb 0.7s 0.12s ease-in-out infinite alternate; }
+    .sound-btn.on .av-bar:nth-child(3) { animation: avb 0.7s 0.24s ease-in-out infinite alternate; }
+    .sound-btn.on .av-bar:nth-child(4) { animation: avb 0.7s 0.36s ease-in-out infinite alternate; }
+    .sound-btn.on .av-bar:nth-child(5) { animation: avb 0.7s 0.48s ease-in-out infinite alternate; }
+    @keyframes avb { from { height: 3px; } to { height: 13px; } }
+
+    /* Hamburger */
+    .nav-burger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      background: none;
+      border: none;
+      padding: 4px;
+    }
+    .nav-burger span {
+      display: block;
+      width: 22px; height: 1.5px;
+      background: var(--paper);
+      border-radius: 2px;
+      transition: all 0.35s;
+    }
+    .nav-burger.open span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+    .nav-burger.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+    .nav-burger.open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+
+    .nav-mobile {
+      display: none;
+      position: fixed;
+      top: var(--nav-h); left: 0; right: 0;
+      background: rgba(7,7,13,0.97);
+      backdrop-filter: blur(24px);
+      border-bottom: 1px solid var(--border);
+      padding: 2rem;
+      flex-direction: column;
+      gap: 1.5rem;
+      z-index: 999;
+      animation: slideDown 0.3s ease;
+    }
+    .nav-mobile.open { display: flex; }
+    .nav-mobile a {
+      font-family: var(--ff-mono);
+      font-size: 0.85rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--paper-dim);
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+    .nav-mobile a:hover { color: var(--gold); }
+    @keyframes slideDown { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: translateY(0); } }
+
+    @media (max-width: 780px) {
+      .nav-links { display: none; }
+      .nav-burger { display: flex; }
+    }
+    @media (max-width: 520px) {
+      .sound-btn .sound-label { display: none; }
+    }
+
+    /* ═══════════════════════════════════════════
+       HERO
+    ═══════════════════════════════════════════ */
+    .hero {
+      position: relative;
+      z-index: 10;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: calc(var(--nav-h) + 3rem) clamp(1.5rem, 6vw, 5rem) 6rem;
+      gap: 0;
+    }
+
+    /* Scroll-reveal utility */
+    .reveal {
+      opacity: 0;
+      transform: translateY(32px);
+      transition: opacity 0.9s ease, transform 0.9s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    /* Stagger via delay vars */
+    .reveal[data-delay="1"] { transition-delay: 0.1s; }
+    .reveal[data-delay="2"] { transition-delay: 0.25s; }
+    .reveal[data-delay="3"] { transition-delay: 0.4s; }
+    .reveal[data-delay="4"] { transition-delay: 0.55s; }
+    .reveal[data-delay="5"] { transition-delay: 0.7s; }
+    .reveal[data-delay="6"] { transition-delay: 0.85s; }
+    .reveal[data-delay="7"] { transition-delay: 1.0s; }
+    .reveal[data-delay="8"] { transition-delay: 1.15s; }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-family: var(--ff-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      border: 1px solid var(--border-gold);
+      background: rgba(200,162,74,0.06);
+      padding: 0.45rem 1.1rem;
+      border-radius: 100px;
+      margin-bottom: 2.2rem;
+    }
+    .eyebrow-dot {
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--gold);
+      animation: pulse-dot 2.4s ease-in-out infinite;
+    }
+    @keyframes pulse-dot {
+      0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgba(200,162,74,0.5); }
+      50%       { opacity: 0.6; box-shadow: 0 0 0 6px rgba(200,162,74,0); }
+    }
+
+    .hero-title {
+      font-family: var(--ff-serif);
+      font-weight: 300;
+      font-size: clamp(3.5rem, 10vw, 9rem);
+      line-height: 0.93;
+      letter-spacing: -0.025em;
+      margin-bottom: 1.6rem;
+      max-width: 14ch;
+    }
+    .hero-title em {
+      font-style: italic;
+      color: var(--gold);
+      display: inline-block;
+      position: relative;
+    }
+    .hero-title .line-bold {
+      display: block;
+      font-weight: 600;
+    }
+
+    .hero-divider {
+      width: clamp(50px, 12vw, 100px);
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      margin: 0 auto 2rem;
+    }
+
+    .hero-sub {
+      font-size: clamp(0.9rem, 1.6vw, 1.05rem);
+      color: var(--paper-dim);
+      line-height: 1.85;
+      max-width: 54ch;
+      margin-bottom: 3rem;
+    }
+    .hero-sub strong { color: rgba(240,235,224,0.88); font-weight: 600; }
+
+    /* ── Ticker ── */
+    .ticker-wrap {
+      width: 100%;
+      max-width: 680px;
+      overflow: hidden;
+      mask-image: linear-gradient(90deg, transparent, black 12%, black 88%, transparent);
+      -webkit-mask-image: linear-gradient(90deg, transparent, black 12%, black 88%, transparent);
+      margin-bottom: 3rem;
+    }
+    .ticker-track {
+      display: flex;
+      gap: 0.75rem;
+      width: max-content;
+      animation: ticker 28s linear infinite;
+    }
+    @keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+    .ticker-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-family: var(--ff-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.06em;
+      color: var(--paper-dimmer);
+      border: 1px solid var(--border);
+      padding: 0.38rem 0.85rem;
+      border-radius: 6px;
+      white-space: nowrap;
+      background: rgba(240,235,224,0.025);
+      transition: color 0.3s, border-color 0.3s;
+    }
+    .ticker-pill:hover { color: var(--gold-pale); border-color: var(--border-gold); }
+    .ticker-dot { width: 5px; height: 5px; border-radius: 50%; flex-shrink: 0; }
+
+    /* ── Waitlist ── */
+    .waitlist-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .waitlist-label {
+      font-family: var(--ff-mono);
+      font-size: 0.65rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--paper-dimmer);
+    }
+    .waitlist-row {
+      display: flex;
+      gap: 0;
+      width: 100%;
+      max-width: 460px;
+      filter: drop-shadow(0 8px 32px rgba(200,162,74,0.1));
+    }
+    .waitlist-input {
+      flex: 1;
+      background: rgba(240,235,224,0.05);
+      border: 1px solid rgba(240,235,224,0.14);
+      border-right: none;
+      color: var(--paper);
+      font-family: var(--ff-sans);
+      font-size: 0.92rem;
+      padding: 0.88rem 1.25rem;
+      border-radius: 10px 0 0 10px;
+      outline: none;
+      transition: background 0.3s, border-color 0.3s;
+    }
+    .waitlist-input::placeholder { color: rgba(240,235,224,0.2); }
+    .waitlist-input:focus {
+      background: rgba(240,235,224,0.08);
+      border-color: rgba(200,162,74,0.45);
+    }
+    .waitlist-btn {
+      background: var(--gold);
+      color: #07070d;
+      font-family: var(--ff-sans);
+      font-weight: 700;
+      font-size: 0.85rem;
+      letter-spacing: 0.05em;
+      padding: 0.88rem 1.6rem;
+      border: none;
+      border-radius: 0 10px 10px 0;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.3s, transform 0.2s;
+    }
+    .waitlist-btn:hover { background: var(--gold-pale); transform: translateX(2px); }
+    .waitlist-note {
+      font-family: var(--ff-mono);
+      font-size: 0.6rem;
+      color: rgba(240,235,224,0.22);
+      letter-spacing: 0.06em;
+    }
+    .waitlist-success {
+      display: none;
+      font-family: var(--ff-mono);
+      font-size: 0.78rem;
+      color: #71d48a;
+      letter-spacing: 0.05em;
+      padding: 0.8rem 1.4rem;
+      border: 1px solid rgba(113,212,138,0.2);
+      background: rgba(113,212,138,0.06);
+      border-radius: 8px;
+    }
+
+    @media (max-width: 500px) {
+      .waitlist-row { flex-direction: column; }
+      .waitlist-input { border-right: 1px solid rgba(240,235,224,0.14); border-radius: 10px 10px 0 0; }
+      .waitlist-btn { border-radius: 0 0 10px 10px; }
+    }
+
+    /* ── Scroll hint ── */
+    .scroll-hint {
+      position: absolute;
+      bottom: 2.5rem;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+      opacity: 0.35;
+      animation: fadeUp 1.5s 1.8s ease both;
+    }
+    .scroll-hint span {
+      font-family: var(--ff-mono);
+      font-size: 0.58rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+    }
+    .scroll-mouse {
+      width: 20px; height: 32px;
+      border: 1.5px solid var(--paper);
+      border-radius: 100px;
+      display: flex;
+      justify-content: center;
+      padding-top: 5px;
+    }
+    .scroll-mouse::before {
+      content: '';
+      width: 3px; height: 6px;
+      background: var(--paper);
+      border-radius: 2px;
+      animation: scroll-wheel 2s ease-in-out infinite;
+    }
+    @keyframes scroll-wheel { 0%,100% { opacity: 1; transform: translateY(0); } 50% { opacity: 0; transform: translateY(6px); } }
+
+    /* ═══════════════════════════════════════════
+       SECTION — DOMAINS
+    ═══════════════════════════════════════════ */
+    section {
+      position: relative;
+      z-index: 10;
+    }
+
+    .section-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 7rem clamp(1.5rem, 5vw, 4rem);
+    }
+
+    .section-tag {
+      font-family: var(--ff-mono);
+      font-size: 0.63rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1rem;
+      display: block;
+    }
+    .section-title {
+      font-family: var(--ff-serif);
+      font-size: clamp(2rem, 5vw, 3.8rem);
+      font-weight: 300;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      margin-bottom: 1rem;
+    }
+    .section-title em { font-style: italic; color: var(--gold); }
+    .section-body {
+      font-size: 0.93rem;
+      color: var(--paper-dim);
+      line-height: 1.85;
+      max-width: 58ch;
+      margin-bottom: 3rem;
+    }
+
+    /* Domains grid */
+    .domains-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 1px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+    .domain-tile {
+      padding: 1.8rem 1.6rem;
+      background: rgba(240,235,224,0.02);
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      transition: background 0.4s, transform 0.3s;
+      cursor: default;
+      position: relative;
+      overflow: hidden;
+    }
+    .domain-tile::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 30% 30%, var(--tile-color, rgba(200,162,74,0.08)), transparent 70%);
+      opacity: 0;
+      transition: opacity 0.4s;
+    }
+    .domain-tile:hover::before { opacity: 1; }
+    .domain-tile:hover { background: rgba(240,235,224,0.04); }
+    .domain-tile:hover .dt-icon { transform: scale(1.1) translateY(-2px); }
+
+    .dt-icon { font-size: 2rem; margin-bottom: 0.85rem; display: block; transition: transform 0.4s; }
+    .dt-name {
+      font-family: var(--ff-sans);
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--paper);
+      margin-bottom: 0.3rem;
+    }
+    .dt-desc {
+      font-family: var(--ff-sans);
+      font-size: 0.78rem;
+      color: var(--paper-dimmer);
+      line-height: 1.6;
+    }
+    .dt-tag {
+      display: inline-block;
+      font-family: var(--ff-mono);
+      font-size: 0.55rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.2rem 0.55rem;
+      border-radius: 100px;
+      margin-top: 0.75rem;
+      border: 1px solid;
+    }
+
+    /* ═══════════════════════════════════════════
+       SECTION — FEATURES BENTO
+    ═══════════════════════════════════════════ */
+    .bento {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      grid-template-rows: auto;
+      gap: 1rem;
+    }
+
+    .bento-card {
+      background: rgba(240,235,224,0.03);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2rem;
+      transition: border-color 0.4s, background 0.4s, transform 0.4s;
+      overflow: hidden;
+      position: relative;
+    }
+    .bento-card:hover {
+      border-color: var(--border-gold);
+      background: rgba(200,162,74,0.04);
+      transform: translateY(-3px);
+    }
+    .bc-icon { font-size: 2.2rem; margin-bottom: 1rem; display: block; }
+    .bc-title {
+      font-family: var(--ff-sans);
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--paper);
+      margin-bottom: 0.5rem;
+    }
+    .bc-body {
+      font-size: 0.85rem;
+      color: var(--paper-dim);
+      line-height: 1.75;
+    }
+
+    /* Bento layout */
+    .bento-card:nth-child(1) { grid-column: span 5; }
+    .bento-card:nth-child(2) { grid-column: span 7; }
+    .bento-card:nth-child(3) { grid-column: span 4; }
+    .bento-card:nth-child(4) { grid-column: span 4; }
+    .bento-card:nth-child(5) { grid-column: span 4; }
+    .bento-card:nth-child(6) { grid-column: span 12; display: flex; align-items: center; gap: 2rem; }
+
+    /* Big card accents */
+    .bento-card:nth-child(1) .bc-num,
+    .bento-card:nth-child(2) .bc-num {
+      font-family: var(--ff-serif);
+      font-size: 4rem;
+      font-weight: 600;
+      color: var(--gold);
+      opacity: 0.4;
+      line-height: 1;
+      margin-bottom: 0.5rem;
+    }
+
+    .bento-card:nth-child(6) .bc-icon { font-size: 3rem; flex-shrink: 0; margin-bottom: 0; }
+    .bento-card:nth-child(6) .bc-body { max-width: 60ch; }
+
+    /* Wave decoration on card 6 */
+    .bc-wave {
+      position: absolute;
+      right: 2rem; top: 50%;
+      transform: translateY(-50%);
+      display: flex;
+      align-items: flex-end;
+      gap: 3px;
+      height: 48px;
+      opacity: 0.15;
+    }
+    .bc-wave span {
+      display: block;
+      width: 4px;
+      background: var(--gold);
+      border-radius: 2px;
+      animation: wave-bar 1.4s ease-in-out infinite alternate;
+    }
+    .bc-wave span:nth-child(1)  { height: 20%; animation-delay: 0.0s; }
+    .bc-wave span:nth-child(2)  { height: 50%; animation-delay: 0.1s; }
+    .bc-wave span:nth-child(3)  { height: 80%; animation-delay: 0.2s; }
+    .bc-wave span:nth-child(4)  { height: 60%; animation-delay: 0.3s; }
+    .bc-wave span:nth-child(5)  { height: 90%; animation-delay: 0.4s; }
+    .bc-wave span:nth-child(6)  { height: 40%; animation-delay: 0.5s; }
+    .bc-wave span:nth-child(7)  { height: 70%; animation-delay: 0.6s; }
+    .bc-wave span:nth-child(8)  { height: 30%; animation-delay: 0.7s; }
+    .bc-wave span:nth-child(9)  { height: 55%; animation-delay: 0.8s; }
+    .bc-wave span:nth-child(10) { height: 85%; animation-delay: 0.9s; }
+    @keyframes wave-bar { from { transform: scaleY(0.4); } to { transform: scaleY(1); } }
+
+    @media (max-width: 860px) {
+      .bento-card:nth-child(1),
+      .bento-card:nth-child(2),
+      .bento-card:nth-child(3),
+      .bento-card:nth-child(4),
+      .bento-card:nth-child(5),
+      .bento-card:nth-child(6) { grid-column: span 12; }
+      .bento-card:nth-child(6) { flex-direction: column; align-items: flex-start; gap: 1rem; }
+      .bc-wave { display: none; }
+    }
+
+    /* ═══════════════════════════════════════════
+       SECTION — MARQUEE STATS
+    ═══════════════════════════════════════════ */
+    .stats-band {
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 3.5rem 0;
+      overflow: hidden;
+    }
+    .stats-track {
+      display: flex;
+      gap: 5rem;
+      width: max-content;
+      animation: ticker 40s linear infinite;
+    }
+    .stat-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.2rem;
+      flex-shrink: 0;
+    }
+    .stat-num {
+      font-family: var(--ff-serif);
+      font-size: 3rem;
+      font-weight: 600;
+      color: var(--paper);
+      line-height: 1;
+    }
+    .stat-num span { color: var(--gold); }
+    .stat-label {
+      font-family: var(--ff-mono);
+      font-size: 0.6rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--paper-dimmer);
+    }
+
+    /* ═══════════════════════════════════════════
+       SECTION — PROMISE
+    ═══════════════════════════════════════════ */
+    .promise-section {
+      border-top: 1px solid var(--border);
+    }
+    .promise-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+    @media (max-width: 700px) {
+      .promise-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    }
+    .promise-items { display: flex; flex-direction: column; gap: 1.5rem; }
+    .promise-item {
+      display: flex;
+      gap: 1.2rem;
+      align-items: flex-start;
+      padding: 1.3rem;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: rgba(240,235,224,0.02);
+      transition: all 0.4s;
+    }
+    .promise-item:hover {
+      border-color: var(--border-gold);
+      background: rgba(200,162,74,0.04);
+    }
+    .pi-icon { font-size: 1.5rem; flex-shrink: 0; line-height: 1; }
+    .pi-title {
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--paper);
+      margin-bottom: 0.3rem;
+    }
+    .pi-body {
+      font-size: 0.82rem;
+      color: var(--paper-dim);
+      line-height: 1.7;
+    }
+
+    .promise-quote {
+      position: relative;
+      padding: 3rem 2.5rem;
+      background: rgba(200,162,74,0.04);
+      border: 1px solid var(--border-gold);
+      border-radius: 20px;
+    }
+    .promise-quote::before {
+      content: '\201C';
+      font-family: var(--ff-serif);
+      font-size: 8rem;
+      color: var(--gold);
+      opacity: 0.15;
+      position: absolute;
+      top: -1.5rem; left: 1.5rem;
+      line-height: 1;
+    }
+    .pq-text {
+      font-family: var(--ff-serif);
+      font-size: clamp(1.4rem, 3vw, 2rem);
+      font-weight: 300;
+      font-style: italic;
+      color: var(--paper);
+      line-height: 1.5;
+      margin-bottom: 1.5rem;
+    }
+    .pq-attr {
+      font-family: var(--ff-mono);
+      font-size: 0.65rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    /* ═══════════════════════════════════════════
+       SECTION — FINAL CTA
+    ═══════════════════════════════════════════ */
+    .cta-section {
+      border-top: 1px solid var(--border);
+      text-align: center;
+    }
+    .cta-glow {
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%,-50%);
+      width: 600px; height: 300px;
+      background: radial-gradient(ellipse, rgba(200,162,74,0.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .cta-title {
+      font-family: var(--ff-serif);
+      font-size: clamp(2.5rem, 7vw, 6rem);
+      font-weight: 300;
+      line-height: 1;
+      letter-spacing: -0.025em;
+      margin-bottom: 1.2rem;
+    }
+    .cta-title em { font-style: italic; color: var(--gold); }
+    .cta-sub {
+      font-size: 0.95rem;
+      color: var(--paper-dim);
+      max-width: 48ch;
+      margin: 0 auto 2.5rem;
+      line-height: 1.8;
+    }
+
+    /* ═══════════════════════════════════════════
+       FOOTER
+    ═══════════════════════════════════════════ */
+    .site-footer {
+      position: relative;
+      z-index: 10;
+      border-top: 1px solid var(--border);
+    }
+    .footer-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 3rem clamp(1.5rem, 5vw, 4rem);
+    }
+    .footer-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 2rem;
+      flex-wrap: wrap;
+      padding-bottom: 2.5rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 2rem;
+    }
+    .footer-brand {}
+    .footer-brand .nav-logo-word { font-size: 1.15rem; }
+    .footer-tagline {
+      font-family: var(--ff-mono);
+      font-size: 0.62rem;
+      letter-spacing: 0.08em;
+      color: var(--paper-dimmer);
+      margin-top: 0.5rem;
+    }
+    .footer-nav-group { display: flex; flex-direction: column; gap: 0.75rem; }
+    .footer-nav-title {
+      font-family: var(--ff-mono);
+      font-size: 0.6rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.25rem;
+    }
+    .footer-nav-group a {
+      font-family: var(--ff-sans);
+      font-size: 0.82rem;
+      color: var(--paper-dimmer);
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+    .footer-nav-group a:hover { color: var(--paper); }
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .footer-copy {
+      font-family: var(--ff-mono);
+      font-size: 0.6rem;
+      letter-spacing: 0.06em;
+      color: rgba(240,235,224,0.2);
+    }
+    .footer-legal {
+      display: flex;
+      gap: 1.5rem;
+    }
+    .footer-legal a {
+      font-family: var(--ff-mono);
+      font-size: 0.6rem;
+      letter-spacing: 0.06em;
+      color: rgba(240,235,224,0.25);
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+    .footer-legal a:hover { color: var(--gold); }
+
+    /* ═══════════════════════════════════════════
+       UTILITIES
+    ═══════════════════════════════════════════ */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .sr-only { position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0 }
+
+    /* ═══════════════════════════════════════════
+       ENTER OVERLAY
+    ═══════════════════════════════════════════ */
+    #enterOverlay {
+      position: fixed;
+      inset: 0;
+      z-index: 99999;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2.5rem;
+      background: #07070d;
+      transition: opacity 0.9s ease, visibility 0.9s ease;
+    }
+    #enterOverlay.hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    /* Ripple rings behind the button */
+    .enter-rings {
+      position: absolute;
+      width: 220px; height: 220px;
+      border-radius: 50%;
+    }
+    .enter-rings::before,
+    .enter-rings::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 1px solid rgba(200,162,74,0.25);
+      animation: ring-expand 3s ease-out infinite;
+    }
+    .enter-rings::after { animation-delay: 1.5s; }
+    @keyframes ring-expand {
+      0%   { transform: scale(1);   opacity: 0.6; }
+      100% { transform: scale(2.4); opacity: 0; }
+    }
+
+    /* Logo above */
+    .enter-logo {
+      font-family: var(--ff-sans);
+      font-weight: 800;
+      font-size: 1.5rem;
+      letter-spacing: -0.045em;
+      color: var(--paper);
+      animation: fadeUp 1s 0.2s ease both;
+    }
+    .enter-logo span { color: var(--gold); }
+    .enter-logo-tld {
+      font-family: var(--ff-mono);
+      font-size: 0.7em;
+      color: var(--gold);
+      opacity: 0.75;
+    }
+
+    /* The enter button */
+    .enter-btn-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: fadeUp 1s 0.5s ease both;
+    }
+    .enter-btn {
+      position: relative;
+      z-index: 1;
+      width: 130px; height: 130px;
+      border-radius: 50%;
+      background: rgba(200,162,74,0.08);
+      border: 1px solid rgba(200,162,74,0.4);
+      color: var(--paper);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      transition: background 0.35s, border-color 0.35s, transform 0.35s;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .enter-btn:hover {
+      background: rgba(200,162,74,0.18);
+      border-color: rgba(200,162,74,0.75);
+      transform: scale(1.06);
+    }
+    .enter-btn:active { transform: scale(0.97); }
+    .enter-btn-icon {
+      font-size: 2rem;
+      line-height: 1;
+      animation: icon-pulse 2.5s ease-in-out infinite;
+    }
+    @keyframes icon-pulse {
+      0%,100% { transform: scale(1); }
+      50%      { transform: scale(1.12); }
+    }
+    .enter-btn-label {
+      font-family: var(--ff-mono);
+      font-size: 0.6rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold-pale);
+    }
+
+    /* Tagline below */
+    .enter-tagline {
+      font-family: var(--ff-serif);
+      font-style: italic;
+      font-size: clamp(1.1rem, 3vw, 1.5rem);
+      font-weight: 300;
+      color: var(--paper-dim);
+      text-align: center;
+      max-width: 36ch;
+      line-height: 1.5;
+      animation: fadeUp 1s 0.8s ease both;
+    }
+
+    /* Skip link */
+    .enter-skip {
+      font-family: var(--ff-mono);
+      font-size: 0.6rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(240,235,224,0.2);
+      background: none;
+      border: none;
+      cursor: pointer;
+      transition: color 0.3s;
+      animation: fadeUp 1s 1.2s ease both;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .enter-skip:hover { color: rgba(240,235,224,0.5); }
+  </style>
+</head>
+<body>
+
+<!-- ════════════════════════════════════════
+     ENTER OVERLAY — unlocks autoplay
+════════════════════════════════════════ -->
+<div id="enterOverlay" role="dialog" aria-modal="true" aria-label="Enter SelfLearn.in">
+  <div class="enter-logo" aria-hidden="true"><span>Self</span>Learn<span class="enter-logo-tld">.in</span></div>
+  <div class="enter-btn-wrap">
+    <div class="enter-rings" aria-hidden="true"></div>
+    <button class="enter-btn" id="enterBtn" aria-label="Enter the site and play audio">
+      <span class="enter-btn-icon" aria-hidden="true">&#9654;</span>
+      <span class="enter-btn-label">Enter</span>
+    </button>
+  </div>
+  <p class="enter-tagline">India&#8217;s universe of knowledge<br>is being built for you.</p>
+  <button class="enter-skip" id="enterSkip">Continue without audio</button>
+</div>
+
+<!-- ════════════════════════════════════════
+     CANVAS BACKGROUND
+════════════════════════════════════════ -->
+<canvas id="bgCanvas" aria-hidden="true"></canvas>
+
+<!-- ════════════════════════════════════════
+     NAV
+════════════════════════════════════════ -->
+<nav class="nav" id="nav" aria-label="Main navigation">
+  <a href="/" class="nav-logo" aria-label="SelfLearn.in">
+    <span class="nav-logo-word"><span>Self</span>Learn</span>
+    <span class="nav-logo-tld">.in</span>
+  </a>
+
+  <ul class="nav-links" role="list">
+    <li><a href="/">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="privacy.html">Privacy</a></li>
+    <li><a href="terms.html">Terms</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+
+  <div class="nav-cta">
+    <button class="sound-btn" id="soundBtn" aria-label="Toggle ambient sound" aria-pressed="false">
+      <div class="av-bars" id="avBars">
+        <div class="av-bar"></div>
+        <div class="av-bar"></div>
+        <div class="av-bar"></div>
+        <div class="av-bar"></div>
+        <div class="av-bar"></div>
+      </div>
+      <span class="sound-label" id="soundLabel">AUDIO</span>
+    </button>
+    <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="nav-mobile" id="navMobile" role="dialog" aria-label="Mobile navigation">
+  <a href="/" onclick="closeMobile()">Home</a>
+  <a href="about.html" onclick="closeMobile()">About</a>
+  <a href="privacy.html" onclick="closeMobile()">Privacy Policy</a>
+  <a href="terms.html" onclick="closeMobile()">Terms &amp; Conditions</a>
+  <a href="contact.html" onclick="closeMobile()">Contact Us</a>
+</div>
+
+<!-- ════════════════════════════════════════
+     HERO
+════════════════════════════════════════ -->
+<section class="hero" aria-label="Welcome">
+
+  <span class="hero-eyebrow reveal" data-delay="1">
+    <span class="eyebrow-dot" aria-hidden="true"></span>
+    Coming Soon &mdash; India&rsquo;s Learning Universe
+  </span>
+
+  <h1 class="hero-title reveal" data-delay="2">
+    <em>Know</em> Every<br>
+    <span class="line-bold">Thing.</span>
+  </h1>
+
+  <div class="hero-divider reveal" data-delay="3" aria-hidden="true"></div>
+
+  <p class="hero-sub reveal" data-delay="4">
+    <strong>SelfLearn.in</strong> is being crafted to be India's most comprehensive self-learning platform —
+    one home for <strong>Technology, Pharma, Mathematics, Science, Social Studies,
+    School Curriculum</strong> and every domain of human knowledge.
+    Text, audio &amp; visual lessons. Free, always.
+  </p>
+
+  <!-- Ticker -->
+  <div class="ticker-wrap reveal" data-delay="5" role="marquee" aria-label="Subject areas">
+    <div class="ticker-track" id="tickerTrack"></div>
+  </div>
+
+  <!-- Waitlist -->
+  <div class="waitlist-wrap reveal" data-delay="6">
+    <p class="waitlist-label">Be first to know when we go live</p>
+    <div class="waitlist-row">
+      <label for="wlEmail" class="sr-only">Your email address</label>
+      <input class="waitlist-input" id="wlEmail" type="email" placeholder="your@email.com" autocomplete="email" />
+      <button class="waitlist-btn" id="wlBtn">Notify Me →</button>
+    </div>
+    <p class="waitlist-note">No spam. Unsubscribe anytime.</p>
+    <p class="waitlist-success" id="wlSuccess" role="status">✦ You're on the list — we'll write to you soon!</p>
+  </div>
+
+  <!-- Scroll hint -->
+  <div class="scroll-hint" aria-hidden="true">
+    <div class="scroll-mouse"></div>
+    <span>Scroll</span>
+  </div>
+
+</section>
+
+<!-- ════════════════════════════════════════
+     STATS BAND
+════════════════════════════════════════ -->
+<div class="stats-band" aria-hidden="true">
+  <div class="stats-track" id="statTrack"></div>
+</div>
+
+<!-- ════════════════════════════════════════
+     DOMAINS SECTION
+════════════════════════════════════════ -->
+<section aria-labelledby="domains-heading">
+  <div class="section-inner">
+    <span class="section-tag reveal">What We Teach</span>
+    <h2 class="section-title reveal" data-delay="1" id="domains-heading">
+      Every Domain.<br><em>One Platform.</em>
+    </h2>
+    <p class="section-body reveal" data-delay="2">
+      From Class 1 arithmetic to clinical pharmacology — we are building a home for every kind of learner.
+      No hopping between a dozen websites. Everything under one roof.
+    </p>
+
+    <div class="domains-grid reveal" data-delay="3">
+      <div class="domain-tile" style="--tile-color:rgba(97,218,251,0.08)">
+        <span class="dt-icon">💻</span>
+        <div class="dt-name">Technology</div>
+        <div class="dt-desc">Web Dev, AI/ML, Data Science, Cloud, DevOps, Cybersecurity &amp; more</div>
+        <span class="dt-tag" style="color:#61dafb;border-color:rgba(97,218,251,0.3)">Coming Up</span>
+      </div>
+      <div class="domain-tile" style="--tile-color:rgba(168,230,207,0.08)">
+        <span class="dt-icon">💊</span>
+        <div class="dt-name">Pharma</div>
+        <div class="dt-desc">Pharmacology, Drug Design, Clinical Research, Regulatory Affairs</div>
+        <span class="dt-tag" style="color:#a8e6cf;border-color:rgba(168,230,207,0.3)">Coming Up</span>
+      </div>
+      <div class="domain-tile" style="--tile-color:rgba(255,217,61,0.08)">
+        <span class="dt-icon">🔢</span>
+        <div class="dt-name">Mathematics</div>
+        <div class="dt-desc">Arithmetic to Calculus, Statistics, Algebra, Discrete Maths</div>
+        <span class="dt-tag" style="color:#ffd93d;border-color:rgba(255,217,61,0.3)">Coming Up</span>
+      </div>
+      <div class="domain-tile" style="--tile-color:rgba(108,99,255,0.08)">
+        <span class="dt-icon">⚗️</span>
+        <div class="dt-name">Science</div>
+        <div class="dt-desc">Physics, Chemistry, Biology — conceptual and applied</div>
+        <span class="dt-tag" style="color:#9d8fff;border-color:rgba(108,99,255,0.3)">Coming Up</span>
+      </div>
+      <div class="domain-tile" style="--tile-color:rgba(247,131,172,0.08)">
+        <span class="dt-icon">🗺️</span>
+        <div class="dt-name">Social Studies</div>
+        <div class="dt-desc">History, Geography, Civics, Economics, Political Science</div>
+        <span class="dt-tag" style="color:#f783ac;border-color:rgba(247,131,172,0.3)">Coming Up</span>
+      </div>
+      <div class="domain-tile" style="--tile-color:rgba(169,227,75,0.08)">
+        <span class="dt-icon">📚</span>
+        <div class="dt-name">School Curriculum</div>
+        <div class="dt-desc">CBSE, ICSE &amp; State Boards — Class 1 to Class 12</div>
+        <span class="dt-tag" style="color:#a9e34b;border-color:rgba(169,227,75,0.3)">Coming Up</span>
+      </div>
+      <div class="domain-tile" style="--tile-color:rgba(116,192,252,0.08)">
+        <span class="dt-icon">🌐</span>
+        <div class="dt-name">Languages</div>
+        <div class="dt-desc">English, Hindi, Sanskrit, regional &amp; foreign languages</div>
+        <span class="dt-tag" style="color:#74c0fc;border-color:rgba(116,192,252,0.3)">Coming Up</span>
+      </div>
+      <div class="domain-tile" style="--tile-color:rgba(200,162,74,0.08)">
+        <span class="dt-icon">🎧</span>
+        <div class="dt-name">Audio Lessons</div>
+        <div class="dt-desc">Learn on the go — narrated lessons for every subject</div>
+        <span class="dt-tag" style="color:#c8a24a;border-color:rgba(200,162,74,0.3)">Coming Up</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     FEATURES BENTO
+════════════════════════════════════════ -->
+<section aria-labelledby="features-heading">
+  <div class="section-inner">
+    <span class="section-tag reveal">Platform Features</span>
+    <h2 class="section-title reveal" data-delay="1" id="features-heading">
+      Built for <em>Real</em> Learners.
+    </h2>
+    <p class="section-body reveal" data-delay="2">
+      Not another tutorial dumping ground. SelfLearn.in is designed around how people actually learn — progressively, in multiple formats, without friction.
+    </p>
+
+    <div class="bento reveal" data-delay="3">
+
+      <div class="bento-card">
+        <div class="bc-num">20+</div>
+        <span class="bc-icon">🌍</span>
+        <div class="bc-title">All Domains Covered</div>
+        <p class="bc-body">Technology, Pharma, Science, Maths, Social, School — and every discipline we can add. One login, every subject.</p>
+      </div>
+
+      <div class="bento-card">
+        <div class="bc-num">∞</div>
+        <span class="bc-icon">♾️</span>
+        <div class="bc-title">Always Free at Core</div>
+        <p class="bc-body">Core learning content will always be free. We are ad-supported so knowledge never sits behind a paywall. Education is a right, not a luxury.</p>
+      </div>
+
+      <div class="bento-card">
+        <span class="bc-icon">📖</span>
+        <div class="bc-title">Text Lessons</div>
+        <p class="bc-body">Clear, structured, first-principles writing. No filler. Each lesson explains the why, not just the what.</p>
+      </div>
+
+      <div class="bento-card">
+        <span class="bc-icon">🎧</span>
+        <div class="bc-title">Audio Learning</div>
+        <p class="bc-body">Narrated lessons for every subject. Learn while commuting, cooking, or anywhere your eyes are busy.</p>
+      </div>
+
+      <div class="bento-card">
+        <span class="bc-icon">📈</span>
+        <div class="bc-title">Progressive Paths</div>
+        <p class="bc-body">Every topic structured from beginner to advanced — so you always know where you are and where to go next.</p>
+      </div>
+
+      <div class="bento-card">
+        <span class="bc-icon">🇮🇳</span>
+        <div class="bc-title">Built for India, Open to the World</div>
+        <p class="bc-body">Aligned with Indian curricula (CBSE, ICSE, State Boards) and Indian industry contexts — but globally relevant and accessible to learners everywhere.</p>
+        <div class="bc-wave" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     PROMISE SECTION
+════════════════════════════════════════ -->
+<section class="promise-section" aria-labelledby="promise-heading">
+  <div class="section-inner">
+    <span class="section-tag reveal">Our Promise</span>
+    <h2 class="section-title reveal" data-delay="1" id="promise-heading">
+      Learning the way it<br><em>should be.</em>
+    </h2>
+
+    <div class="promise-grid">
+      <div class="promise-items reveal" data-delay="2">
+        <div class="promise-item">
+          <span class="pi-icon">🎯</span>
+          <div>
+            <div class="pi-title">Clarity Over Complexity</div>
+            <p class="pi-body">Every concept explained from first principles. No assumed knowledge, no jargon walls, no "just Google it" moments.</p>
+          </div>
+        </div>
+        <div class="promise-item">
+          <span class="pi-icon">🔄</span>
+          <div>
+            <div class="pi-title">Continuously Updated</div>
+            <p class="pi-body">Domains evolve. Our content evolves with them. Technology, pharma regulations, curriculum changes — we keep up.</p>
+          </div>
+        </div>
+        <div class="promise-item">
+          <span class="pi-icon">🌱</span>
+          <div>
+            <div class="pi-title">For Every Level</div>
+            <p class="pi-body">Whether you are a Class 5 student or a senior research professional — there is a starting point and a path forward for you.</p>
+          </div>
+        </div>
+        <div class="promise-item">
+          <span class="pi-icon">🔒</span>
+          <div>
+            <div class="pi-title">No Paywalls on Core Learning</div>
+            <p class="pi-body">We are ad-supported. The fundamental content — lessons, references, explanations — will never be locked behind a subscription.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="promise-quote reveal" data-delay="3">
+        <p class="pq-text">
+          "Every person in India deserves access to quality learning materials,
+          regardless of their background, income, or location."
+        </p>
+        <p class="pq-attr">— The SelfLearn.in Mission</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     FINAL CTA
+════════════════════════════════════════ -->
+<section class="cta-section" aria-labelledby="cta-heading">
+  <div class="section-inner" style="position:relative;">
+    <div class="cta-glow" aria-hidden="true"></div>
+
+    <h2 class="cta-title reveal" id="cta-heading">
+      The knowledge<br>universe is <em>coming.</em>
+    </h2>
+    <p class="cta-sub reveal" data-delay="1">
+      Join thousands of learners already waiting for SelfLearn.in.
+      Be the first to access every domain when we go live.
+    </p>
+
+    <!-- Reuse waitlist form -->
+    <div class="waitlist-wrap reveal" data-delay="2">
+      <div class="waitlist-row" style="justify-content:center;">
+        <label for="wlEmail2" class="sr-only">Your email address</label>
+        <input class="waitlist-input" id="wlEmail2" type="email" placeholder="your@email.com" autocomplete="email" />
+        <button class="waitlist-btn" id="wlBtn2">Join the Waitlist →</button>
+      </div>
+      <p class="waitlist-note">No spam. Unsubscribe anytime. We care about your privacy.</p>
+      <p class="waitlist-success" id="wlSuccess2" role="status">✦ You're on the list — we'll write to you soon!</p>
+    </div>
+
+    <!-- Social row -->
+    <div class="reveal" data-delay="3" style="margin-top:3rem; display:flex; justify-content:center; gap:1.5rem; flex-wrap:wrap;">
+      <a href="https://twitter.com/selflearnin" target="_blank" rel="noopener"
+         style="font-family:var(--ff-mono);font-size:0.65rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--paper-dimmer);text-decoration:none;border:1px solid var(--border);padding:0.45rem 1rem;border-radius:100px;transition:all 0.3s;"
+         onmouseover="this.style.color='var(--gold)';this.style.borderColor='var(--border-gold)'"
+         onmouseout="this.style.color='var(--paper-dimmer)';this.style.borderColor='var(--border)'">𝕏 Twitter</a>
+      <a href="https://instagram.com/selflearn.in" target="_blank" rel="noopener"
+         style="font-family:var(--ff-mono);font-size:0.65rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--paper-dimmer);text-decoration:none;border:1px solid var(--border);padding:0.45rem 1rem;border-radius:100px;transition:all 0.3s;"
+         onmouseover="this.style.color='var(--gold)';this.style.borderColor='var(--border-gold)'"
+         onmouseout="this.style.color='var(--paper-dimmer)';this.style.borderColor='var(--border)'">◎ Instagram</a>
+      <a href="https://linkedin.com/company/selflearnin" target="_blank" rel="noopener"
+         style="font-family:var(--ff-mono);font-size:0.65rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--paper-dimmer);text-decoration:none;border:1px solid var(--border);padding:0.45rem 1rem;border-radius:100px;transition:all 0.3s;"
+         onmouseover="this.style.color='var(--gold)';this.style.borderColor='var(--border-gold)'"
+         onmouseout="this.style.color='var(--paper-dimmer)';this.style.borderColor='var(--border)'">in LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════ -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="/" class="nav-logo" aria-label="SelfLearn.in Home">
+          <span class="nav-logo-word"><span>Self</span>Learn</span>
+          <span class="nav-logo-tld">.in</span>
+        </a>
+        <p class="footer-tagline">India's all-in-one self-learning platform.<br>Every domain. Every level. Free.</p>
+      </div>
+      <div class="footer-nav-group">
+        <p class="footer-nav-title">Pages</p>
+        <a href="/">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+      <div class="footer-nav-group">
+        <p class="footer-nav-title">Legal</p>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+        <a href="sitemap.xml">Sitemap</a>
+      </div>
+      <div class="footer-nav-group">
+        <p class="footer-nav-title">Contact</p>
+        <a href="/cdn-cgi/l/email-protection#254d4049494a6556404943494044574b0b4c4b"><span class="__cf_email__" data-cfemail="4c24292020230c3f29202a20292d3e22622522">[email&#160;protected]</span></a>
+        <a href="/cdn-cgi/l/email-protection#3f4c4a4f4f504d4b7f4c5a5359535a5e4d51115651"><span class="__cf_email__" data-cfemail="4b383e3b3b24393f0b382e272d272e2a3925652225">[email&#160;protected]</span></a>
+        <a href="/cdn-cgi/l/email-protection#6e0f0a180b1c1a071d0b2e1d0b0208020b0f1c00400700"><span class="__cf_email__" data-cfemail="345550425146405d47517447515852585155465a1a5d5a">[email&#160;protected]</span></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 SelfLearn.in &mdash; All rights reserved &mdash; Hyderabad, India</p>
+      <nav class="footer-legal" aria-label="Legal links">
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<!-- ════════════════════════════════════════
+     JAVASCRIPT
+════════════════════════════════════════ -->
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+/* ── Canvas blob background ── */
+(function() {
+  const canvas = document.getElementById('bgCanvas');
+  const ctx = canvas.getContext('2d');
+  let W, H, t = 0;
+
+  const blobs = [
+    { x: 0.15, y: 0.12, r: 0.38, color: [42, 96, 73],   speed: 0.00018 },
+    { x: 0.82, y: 0.78, r: 0.32, color: [110, 52, 104],  speed: 0.00022 },
+    { x: 0.55, y: 0.45, r: 0.28, color: [200, 162, 74],  speed: 0.00015 },
+    { x: 0.25, y: 0.85, r: 0.22, color: [30, 60, 100],   speed: 0.00020 },
+  ];
+
+  function resize() {
+    W = canvas.width  = window.innerWidth;
+    H = canvas.height = window.innerHeight;
+  }
+
+  function draw(ts) {
+    t = ts;
+    ctx.clearRect(0, 0, W, H);
+    ctx.fillStyle = '#07070d';
+    ctx.fillRect(0, 0, W, H);
+
+    blobs.forEach((b, i) => {
+      const ox = Math.sin(t * b.speed + i * 1.7) * 0.06;
+      const oy = Math.cos(t * b.speed + i * 2.3) * 0.05;
+      const cx = (b.x + ox) * W;
+      const cy = (b.y + oy) * H;
+      const r  = b.r * Math.min(W, H);
+
+      const grad = ctx.createRadialGradient(cx, cy, 0, cx, cy, r);
+      grad.addColorStop(0, `rgba(${b.color.join(',')},0.18)`);
+      grad.addColorStop(1, `rgba(${b.color.join(',')},0)`);
+      ctx.fillStyle = grad;
+      ctx.beginPath();
+      ctx.arc(cx, cy, r, 0, Math.PI * 2);
+      ctx.fill();
+    });
+
+    requestAnimationFrame(draw);
+  }
+
+  window.addEventListener('resize', resize);
+  resize();
+  requestAnimationFrame(draw);
+})();
+
+/* ── Ticker ── */
+(function() {
+  const subjects = [
+    { name: 'Web Development',    color: '#61dafb' },
+    { name: 'AI & Machine Learning', color: '#ff6b6b' },
+    { name: 'Pharmacology',       color: '#a8e6cf' },
+    { name: 'Calculus',           color: '#ffd93d' },
+    { name: 'Physics',            color: '#c8a24a' },
+    { name: 'Organic Chemistry',  color: '#9d8fff' },
+    { name: 'Biology',            color: '#51cf66' },
+    { name: 'Indian History',     color: '#e8d5b7' },
+    { name: 'Geography',          color: '#74c0fc' },
+    { name: 'Economics',          color: '#f783ac' },
+    { name: 'CBSE Class 10',      color: '#a9e34b' },
+    { name: 'Cloud Computing',    color: '#5bc8f5' },
+    { name: 'Data Science',       color: '#ff922b' },
+    { name: 'Drug Formulation',   color: '#a8e6cf' },
+    { name: 'Statistics',         color: '#ffd43b' },
+    { name: 'Civics & Politics',  color: '#e599f7' },
+    { name: 'Robotics',           color: '#c8a24a' },
+    { name: 'ICSE Curriculum',    color: '#69db7c' },
+  ];
+  const track = document.getElementById('tickerTrack');
+  [...subjects, ...subjects].forEach(s => {
+    const el = document.createElement('div');
+    el.className = 'ticker-pill';
+    el.innerHTML = `<span class="ticker-dot" style="background:${s.color};opacity:0.7"></span>${s.name}`;
+    track.appendChild(el);
+  });
+})();
+
+/* ── Stats band ── */
+(function() {
+  const stats = [
+    { num: '20+',  unit: '',  label: 'Domains Planned' },
+    { num: '500+', unit: '',  label: 'Topics in Build' },
+    { num: '3',    unit: '',  label: 'Content Formats' },
+    { num: '100%', unit: '',  label: 'Free Core Content' },
+    { num: '∞',    unit: '',  label: 'Curiosity Supported' },
+    { num: '1',    unit: '',  label: 'Platform, All Subjects' },
+  ];
+  const track = document.getElementById('statTrack');
+  [...stats, ...stats].forEach(s => {
+    const el = document.createElement('div');
+    el.className = 'stat-item';
+    el.innerHTML = `<div class="stat-num">${s.num}<span>${s.unit}</span></div><div class="stat-label">${s.label}</div>`;
+    track.appendChild(el);
+  });
+})();
+
+/* ── Nav scroll ── */
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 20);
+}, { passive: true });
+
+/* ── Mobile nav ── */
+const burger = document.getElementById('navBurger');
+const mobileMenu = document.getElementById('navMobile');
+function closeMobile() {
+  burger.classList.remove('open');
+  mobileMenu.classList.remove('open');
+  burger.setAttribute('aria-expanded', 'false');
+}
+burger.addEventListener('click', () => {
+  const isOpen = burger.classList.toggle('open');
+  mobileMenu.classList.toggle('open', isOpen);
+  burger.setAttribute('aria-expanded', String(isOpen));
+});
+
+/* ── Scroll reveal ── */
+const revealEls = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+}, { threshold: 0.12 });
+// Trigger hero items immediately
+revealEls.forEach(el => {
+  if (el.closest('.hero')) {
+    setTimeout(() => el.classList.add('visible'), parseInt(el.dataset.delay || 0) * 150);
+  } else {
+    observer.observe(el);
+  }
+});
+
+/* ── Enter overlay + audio.wav autoplay ── */
+const soundBtn   = document.getElementById('soundBtn');
+const soundLabel = document.getElementById('soundLabel');
+const overlay    = document.getElementById('enterOverlay');
+const enterBtn   = document.getElementById('enterBtn');
+const enterSkip  = document.getElementById('enterSkip');
+
+const audio = new Audio('audio.wav');
+audio.loop   = false;
+audio.volume = 0;
+
+let audioOn = false;
+
+/* Smooth volume fade */
+function fadeTo(targetVol, ms) {
+  const start    = audio.volume;
+  const diff     = targetVol - start;
+  const steps    = 50;
+  const interval = ms / steps;
+  let step = 0;
+  clearInterval(audio._ft);
+  audio._ft = setInterval(() => {
+    step++;
+    audio.volume = Math.min(1, Math.max(0, start + diff * (step / steps)));
+    if (step >= steps) {
+      clearInterval(audio._ft);
+      if (targetVol === 0) audio.pause();
+    }
+  }, interval);
+}
+
+/* Dismiss overlay, optionally start audio */
+function dismissOverlay(withAudio) {
+  overlay.classList.add('hidden');
+  /* After transition ends, remove from DOM so it can't interfere */
+  overlay.addEventListener('transitionend', () => overlay.remove(), { once: true });
+
+  if (withAudio) {
+    audio.volume = 0;
+    audio.play().then(() => {
+      audioOn = true;
+      fadeTo(0.6, 2200);          /* Gentle 2.2s fade-in */
+      soundBtn.classList.add('on');
+      soundLabel.textContent = 'ON';
+      soundBtn.setAttribute('aria-pressed', 'true');
+    }).catch(() => {
+      /* Extremely rare: play() rejected even after user gesture */
+      audioOn = false;
+    });
+  }
+}
+
+/* Enter button — play audio */
+enterBtn.addEventListener('click', () => dismissOverlay(true));
+
+/* Skip button — no audio */
+enterSkip.addEventListener('click', () => dismissOverlay(false));
+
+/* Nav toggle button — after overlay dismissed */
+soundBtn.addEventListener('click', () => {
+  /* If overlay still showing, treat as Enter+audio */
+  if (document.getElementById('enterOverlay')) {
+    dismissOverlay(true);
+    return;
+  }
+  audioOn = !audioOn;
+  if (audioOn) {
+    audio.play();
+    fadeTo(0.6, 1200);
+    soundBtn.classList.add('on');
+    soundLabel.textContent = 'ON';
+    soundBtn.setAttribute('aria-pressed', 'true');
+  } else {
+    fadeTo(0, 1200);
+    soundBtn.classList.remove('on');
+    soundLabel.textContent = 'OFF';
+    soundBtn.setAttribute('aria-pressed', 'false');
+  }
+});
+
+/* ── Waitlist forms ── */
+function handleWaitlist(inputId, btnId, successId) {
+  document.getElementById(btnId).addEventListener('click', () => {
+    const input = document.getElementById(inputId);
+    const email = input.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      input.style.borderColor = 'rgba(255,90,90,0.55)';
+      setTimeout(() => input.style.borderColor = '', 2000);
+      return;
+    }
+    // Wire to Mailchimp / ConvertKit / your API here
+    console.log('Waitlist:', email);
+    input.closest('.waitlist-row') && (input.closest('.waitlist-row').style.display = 'none');
+    input.closest('.waitlist-wrap').querySelector('.waitlist-label') &&
+      (input.closest('.waitlist-wrap').querySelector('.waitlist-label').style.display = 'none');
+    input.closest('.waitlist-wrap').querySelector('.waitlist-note') &&
+      (input.closest('.waitlist-wrap').querySelector('.waitlist-note').style.display = 'none');
+    document.getElementById(successId).style.display = 'block';
+  });
+}
+handleWaitlist('wlEmail',  'wlBtn',  'wlSuccess');
+handleWaitlist('wlEmail2', 'wlBtn2', 'wlSuccess2');
+
+/* ── Mouse parallax on hero title ── */
+const heroTitle = document.querySelector('.hero-title');
+window.addEventListener('mousemove', e => {
+  const x = (e.clientX / window.innerWidth  - 0.5) * 10;
+  const y = (e.clientY / window.innerHeight - 0.5) * 6;
+  heroTitle.style.transform = `translate(${x * 0.25}px, ${y * 0.25}px)`;
+}, { passive: true });
+</script>
+
+</body>
+</html>
